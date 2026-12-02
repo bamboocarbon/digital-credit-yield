@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:55:30.025Z",
+ "generatedAt": "2026-12-02T13:55:32.746Z",
  "windowDays": 14,
  "errors": [],
  "sec": {
@@ -13,7 +13,7 @@
  },
  "swc": {
   "ok": true,
-  "items": 5
+  "items": 4
  },
  "counts": {
   "ok": true,
