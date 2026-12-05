@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-04T13:55:35.450Z",
+ "fetchedAt": "2026-12-05T13:55:53.551Z",
  "MSTR": {
   "cik": "0001050446",
   "filings": [
@@ -124,6 +124,13 @@
  "DFDV": {
   "cik": "0001805526",
   "filings": [
+   {
+    "form": "FWP",
+    "date": "2026-12-04",
+    "accession": "0001805526-26-000197",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000197/fwpspencerinvests.htm",
+    "docs": []
+   },
    {
     "form": "FWP",
     "date": "2026-12-04",
