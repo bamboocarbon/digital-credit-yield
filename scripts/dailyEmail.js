@@ -326,9 +326,9 @@ async function run() {
       changeLine = `<div style="font-size:11px;margin-top:2px;color:${up ? '#4ade80' : '#ef4444'};">${up ? '▲' : '▼'} ${Math.abs(q.changePercent ?? 0).toFixed(2)}%</div>`;
       yieldLine  = effYield != null ? `<div style="font-size:11px;margin-top:2px;color:#8a9ab5;">${effYield.toFixed(2)}% yield</div>` : '';
     } else {
-      const rates = { STRC: '12.0%', SATA: '13.0%', BMNP: '9.5%', CHAD: '13.0%', MORE: '12.0%' };
-      priceLine  = `<div style="font-size:11px;font-weight:600;color:#8a9ab5;margin-top:3px;">Listing soon</div>`;
-      changeLine = `<div style="font-size:11px;margin-top:2px;color:#8a9ab5;">${rates[t] || ''} ${t === 'BMNP' ? 'fixed' : 'rate'}</div>`;
+      const rate = ASSET_RATES[t] != null ? `${ASSET_RATES[t].toFixed(2)}%` : '';
+      priceLine  = `<div style="font-size:11px;font-weight:600;color:#8a9ab5;margin-top:3px;">Price unavailable</div>`;
+      changeLine = `<div style="font-size:11px;margin-top:2px;color:#8a9ab5;">${rate} ${t === 'BMNP' ? 'fixed' : 'rate'}</div>`;
       yieldLine  = '';
     }
     return `<td width="${100 / snapTickers.length}%" valign="top" bgcolor="#0b1422" style="background-color:#0b1422;border:1px solid #1a2740;border-radius:10px;padding:8px 10px;">` +

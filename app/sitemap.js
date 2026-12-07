@@ -35,6 +35,7 @@ export default function sitemap() {
     { url: `${base}/money-flow`,          lastModified: now,          changeFrequency: 'weekly',  priority: 0.7 },
     { url: `${base}/blog`,                lastModified: now,          changeFrequency: 'weekly',  priority: 0.7 },
     // Rarely-changing pages — fix dates, update manually when content changes
+    { url: `${base}/subscribe`,           lastModified: '2026-12-07', changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/faq`,                 lastModified: '2026-11-16', changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/risks`,               lastModified: '2026-11-16', changeFrequency: 'monthly', priority: 0.6 },
     { url: `${base}/glossary`,            lastModified: '2026-11-16', changeFrequency: 'monthly', priority: 0.5 },

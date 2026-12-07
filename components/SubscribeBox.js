@@ -22,7 +22,7 @@ export default function SubscribeBox() {
       style={{ background: 'var(--bg-card)', border: '1px solid var(--accent-gold)' }}>
       <h2 className="text-xl sm:text-2xl font-bold mb-2">Get the Daily Snapshot</h2>
       <p className="text-sm sm:text-base mb-5" style={{ color: 'var(--text-muted)' }}>
-        STRC and SATA prices, dividend insight and the daily chart — delivered to your inbox every market day.
+        STRC, SATA, BMNP, CHAD and MORE prices, dividend insight and the daily chart — delivered to your inbox every market day.
       </p>
       {status === 'done' ? (
         <p className="text-base font-semibold" style={{ color: 'var(--accent-gold)' }}>

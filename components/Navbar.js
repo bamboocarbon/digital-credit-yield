@@ -14,6 +14,7 @@ const links = [
   { label: 'Blog', href: '/blog' },
   { label: 'About Me', href: '/about' },
   { label: 'Contact', href: '/contact' },
+  { label: 'Subscribe', href: '/subscribe' },
 ];
 
 // Ticker hub pages — the "Hub" link is highlighted on any of them
@@ -60,7 +61,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop links — one row */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-6">
             {links.map(renderLink)}
             <a
               href="https://x.com/DCYieldHub"
@@ -77,7 +78,7 @@ export default function Navbar() {
           {/* Hamburger */}
           <button
             onClick={() => setOpen(!open)}
-            className="md:hidden flex items-center justify-center min-h-[44px] min-w-[44px] rounded-lg"
+            className="lg:hidden flex items-center justify-center min-h-[44px] min-w-[44px] rounded-lg"
             style={{ color: 'var(--text-muted)' }}
             aria-label="Toggle menu"
           >
@@ -93,7 +94,7 @@ export default function Navbar() {
 
       {/* Mobile dropdown */}
       {open && (
-        <div className="md:hidden" style={{ borderTop: '1px solid var(--border)', background: 'var(--bg-card)' }}>
+        <div className="lg:hidden" style={{ borderTop: '1px solid var(--border)', background: 'var(--bg-card)' }}>
           <div className="px-4 py-3 flex flex-col gap-1">
             {allLinks.map(link => (
               <Link
