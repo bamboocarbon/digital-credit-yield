@@ -108,3 +108,40 @@ format when you update it). So when you add dividend rows, a rate, or a new DIVI
 themselves. Do NOT hardcode per-share amounts in those places. Hand-written and still yours to check: the SATA reserve
 policy wording (18 months; cash and marketable securities; not ring-fenced) and the "What could go wrong" lists on the
 BMNP/CHAD/MORE hubs (rates, call prices, reserve months, share counts) — update them if a filing changes one of those facts.
+
+## DCY Regulatory & News Scan — news report (last task of each run)
+After all other steps, and before the end-of-run notification, write a news report if the run found
+material news. On a run with nothing material, write no report and say so in the written report.
+
+1. Write `data/news-report/latest.json` in the format below.
+2. Push it alone to its own branch, leaving the session branch as it was:
+   `B=$(git branch --show-current); git fetch origin main && git switch -c claude/news-report-$(date -u +%F) origin/main`,
+   add and commit only that file, `git push -u origin HEAD`, then `git switch "$B"`.
+   This branch needs no go-ahead (it does not deploy the site) and is never merged into main.
+3. The News report GitHub workflow builds the PDF and emails it to Robin for review.
+
+```json
+{
+  "date": "2026-12-07",
+  "stories": [
+    { "ticker": "MORE", "top": true, "headline": "Short headline", "body": "Two to four factual sentences.",
+      "sourceLabel": "SWC RNS, 7 Dec", "sourceUrl": "https://..." }
+  ],
+  "holdings": {
+    "STRC": { "change": "+500 BTC", "total": "853,000 BTC" },
+    "SATA": { "change": "+758.2 BTC", "total": "44,210.2 BTC" },
+    "BMNP": { "change": "+8,623 ETH", "total": "6,101,827 ETH" },
+    "CHAD": { "change": "+4,918 SOL", "total": "2,633,717 SOL" },
+    "MORE": { "change": "-805 BTC", "total": "2,100 BTC" }
+  }
+}
+```
+
+Rules for the report, which is meant for publication:
+- Work from the filings and the scan's full findings, not from a shortened summary. Check each of the
+  five issuers for purchases or sales before writing; every one needs a `holdings` entry. If an issuer
+  announced nothing this week, use "No update announced" as `change`.
+- One story per ticker with news. Before it goes in, check every figure against the source linked.
+- `top: true` on one story only, and only for a clearly major event. Otherwise leave it off.
+- Factual and neutral: no advice, forecasts or hype. Attribute company claims ("The board says").
+- British spelling. Keep it to one page where possible: bodies under 60 words each.

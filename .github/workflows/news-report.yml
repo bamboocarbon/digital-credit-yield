@@ -1,0 +1,28 @@
+name: News report
+
+# The daily DCY scan pushes data/news-report/latest.json to a claude/news-report-<date> branch.
+# This builds the PDF + PNG and emails them to Robin for review. It never emails subscribers.
+# Branches other than main don't deploy the site.
+on:
+  push:
+    branches: ['claude/news-report-**']
+    paths: ['data/news-report/latest.json']
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install PDF tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils fonts-liberation
+      - name: Build and email the report
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: node scripts/newsReport.mjs data/news-report/latest.json out --send
