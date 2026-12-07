@@ -45,7 +45,8 @@ body{width:210mm;font-family:Arial,Helvetica,sans-serif;color:#f9fafb}
 nav{background:#111827;border-bottom:1px solid #1f2937;padding:4mm 12mm;display:flex;justify-content:space-between;align-items:center;font-size:9pt;color:#9ca3af}
 nav b{color:#f9fafb;font-size:13pt}nav i{display:inline-block;width:3mm;height:3mm;background:#c8893a;border-radius:2px;margin-right:2.5mm}
 header{text-align:center;padding:5mm 12mm 4mm}header h1{font-size:25pt}
-header div{display:inline-block;margin-top:2.5mm;border:1px solid #f5a623;color:#f5a623;border-radius:8px;padding:1.5mm 5mm;font-size:10.5pt;font-weight:700}
+header div{margin-top:2mm;font-size:13pt;color:#9ca3af}
+header h2{display:inline-block;margin-top:3mm;border:1px solid #f5a623;color:#f5a623;border-radius:10px;padding:2.5mm 5mm;font-size:15pt}
 main{padding:0 12mm}.card{background:#111827;border:1px solid #1f2937;border-radius:10px;padding:3mm 5mm;margin-bottom:2.6mm;break-inside:avoid}
 .lead{border-color:#c8893a;position:relative;margin-top:2mm}.lead em{position:absolute;top:-2mm;right:5mm;background:#c8893a;color:#0a0f1e;font-style:normal;font-size:7.5pt;font-weight:700;letter-spacing:.5px;padding:.6mm 2.5mm;border-radius:4px}
 h3{font-size:11.5pt;margin-bottom:1.5mm}h3 span{font-size:8pt;padding:2px 6px;border-radius:4px;margin-right:7px;vertical-align:1px}
@@ -55,7 +56,7 @@ table{width:100%;border-collapse:collapse;font-size:9pt}td{padding:1.1mm 0;borde
 footer{padding:3mm 12mm;font-size:7pt;color:#6b7280;text-align:center;break-inside:avoid}
 </style>
 <nav><span><i></i><b>Digital Credit Yield</b></span><span>digitalcredityield.com &middot; @DCYieldHub</span></nav>
-<header><h1>Daily News Report</h1><div>${longDate}</div></header>
+<header><h1>Daily News Report</h1><div>${longDate}</div><h2>Tracking STRC, SATA, BMNP, CHAD and MORE for growth</h2></header>
 <main>${stories}<div class="card"><h4>Treasury holdings: latest weekly change and total</h4><table>${rows}</table></div></main>
 <footer>Compiled from company filings and announcements; check the original documents before relying on any figure.<br>Not financial advice. For information only. Always do your own research before making any investment decisions.</footer>`;
 
