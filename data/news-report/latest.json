@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-07",
+ "stories": [
+  {
+   "ticker": "MORE",
+   "headline": "Smarter Web sells 805 BTC and repays its debt",
+   "body": "The Smarter Web Company, issuer of MORE, sold 805 bitcoin for about £27.5M (average £34,184) and repaid its Coinbase credit facility in full. It now holds 2,100 BTC. The board says this removes all outstanding collateralised debt and the associated liquidation risk.",
+   "sourceLabel": "SWC RNS, 7 Dec",
+   "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/repayment-of-coinbase-facility-and-bitcoin-sale/9910974",
+   "top": true
+  },
+  {
+   "ticker": "STRC",
+   "headline": "Strategy buys back STRC and adds 500 BTC",
+   "body": "In the week to 6 December, $292.7M of net proceeds from MSTR share sales funded the repurchase of 3,033,157 STRC shares. Strategy also bought 500 BTC at an average $48,270. The USD Reserve is $3.70B.",
+   "sourceLabel": "Strategy 8-K, 7 Dec",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+  },
+  {
+   "ticker": "SATA",
+   "headline": "Strive adds bitcoin",
+   "body": "Strive bought 90 BTC in the week to 4 December, with a further 667.85 BTC (about $30.0M) settling on 7 December. Total holdings: 44,210.2 BTC. Cash and equivalents were $454.2M at 4 December.",
+   "sourceLabel": "Strive 8-K, 7 Dec",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm"
+  },
+  {
+   "ticker": "BMNP",
+   "headline": "13 dividends declared and a $385M buyback authorised",
+   "body": "Record dates run from 24 December 2026 to 16 March 2027, with payments from 4 January to 26 March 2027 of $0.1056 to $0.2375 a share. Bitmine authorised up to $385M of BMNP repurchases; none had been made. It added 8,623 ETH, and its annualised staking revenue run-rate is $259M.",
+   "sourceLabel": "Bitmine release, 7 Dec",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/ex99-1.htm"
+  },
+  {
+   "ticker": "CHAD",
+   "headline": "DeFi Development adds 4,918 SOL",
+   "body": "From 30 November to 4 December, SOL and SOL equivalents grew by 4,918 to 2,633,717, a thirteenth consecutive week of growth. CHAD's 45th consecutive business-day dividend was scheduled for 7 December; the annual rate is 14.00% on the $10 stated amount.",
+   "sourceLabel": "DFDV release, 7 Dec",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000199/dfdv-exx991_12726.htm"
+  }
+ ],
+ "holdings": {
+  "STRC": {
+   "change": "+500 BTC",
+   "total": "853,000 BTC"
+  },
+  "SATA": {
+   "change": "+758.2 BTC",
+   "total": "44,210.2 BTC"
+  },
+  "BMNP": {
+   "change": "+8,623 ETH",
+   "total": "6,101,827 ETH"
+  },
+  "CHAD": {
+   "change": "+4,918 SOL",
+   "total": "2,633,717 SOL"
+  },
+  "MORE": {
+   "change": "-805 BTC",
+   "total": "2,100 BTC"
+  }
+ }
+}
