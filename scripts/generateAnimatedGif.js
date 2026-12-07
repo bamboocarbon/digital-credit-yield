@@ -4,6 +4,7 @@
 
 import { createCanvas } from '@napi-rs/canvas';
 import { createRequire } from 'module';
+import { ASSET_RATES } from '../lib/constants.js';
 const require = createRequire(import.meta.url);
 const GIFEncoder = require('gif-encoder-2');
 
@@ -253,11 +254,10 @@ function renderFrame(ctx, frame, series, yMin, yMax, title, date, months, quotes
         ctx.font = '10px Arial, sans-serif';
         ctx.fillText(`${up ? '▲' : '▼'} ${Math.abs(q.changePercent ?? 0).toFixed(2)}%`, innerX, SN_Y0 + 20 + lineGap * 2);
       } else {
-        const RATES = { STRC: '12.0%', SATA: '13.0%', BMNP: '9.5%', CHAD: '13.0%', MORE: '12.0%' };
         ctx.fillStyle = '#8a9ab5';
         ctx.font = '10px Arial, sans-serif';
-        ctx.fillText('Listing soon', innerX, SN_Y0 + 20 + lineGap);
-        ctx.fillText(`${RATES[t] || ''} ${t === 'MORE' || t === 'CHAD' ? 'var.' : 'fixed'}`, innerX, SN_Y0 + 20 + lineGap * 2);
+        ctx.fillText('Price unavailable', innerX, SN_Y0 + 20 + lineGap);
+        ctx.fillText(`${ASSET_RATES[t] != null ? `${ASSET_RATES[t].toFixed(2)}%` : ''} ${t === 'MORE' || t === 'CHAD' ? 'var.' : 'fixed'}`, innerX, SN_Y0 + 20 + lineGap * 2);
       }
     });
   }

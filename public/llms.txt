@@ -5,8 +5,8 @@
 ## Main Pages
 
 - [Home](https://www.digitalcredityield.com/): Overview of STRC, SATA and BMNP with live prices and current yields.
-- [STRC Hub](https://www.digitalcredityield.com/strc): Full hub for STRC (Strategy Perpetual Preferred Stock, 11.50% annual rate, semi-monthly cash dividends, Nasdaq).
-- [SATA Hub](https://www.digitalcredityield.com/sata): Full hub for SATA (Strive Perpetual Preferred Equity, 13.00% annual rate, daily cash dividends, Nasdaq).
+- [STRC Hub](https://www.digitalcredityield.com/strc): Full hub for STRC (Strategy Perpetual Preferred Stock, variable annual rate, daily cash dividends, Nasdaq).
+- [SATA Hub](https://www.digitalcredityield.com/sata): Full hub for SATA (Strive Perpetual Preferred Equity, variable annual rate, daily cash dividends, Nasdaq).
 - [BMNP Hub](https://www.digitalcredityield.com/bmnp): Full hub for BMNP (Bitmine Immersion Technologies Series A Perpetual Preferred Stock, 9.50% fixed rate, weekly cash dividends, NYSE).
 - [Money Flow](https://www.digitalcredityield.com/money-flow): Weekly capital raised by STRC, SATA and BMNP from SEC 8-K filings since each IPO.
 - [Blog](https://www.digitalcredityield.com/blog): Articles on STRC, SATA, BMNP, preferred stock investing, and dividend strategies.

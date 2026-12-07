@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import CapitalPyramid from '@/components/CapitalPyramid';
 import StrategyCashPotsDiagram from '@/components/StrategyCashPotsDiagram';
-import { DIVIDEND_RESERVE, STRATEGY_BTC_HOLDINGS, STRIVE_BTC_HOLDINGS, BITMINE_ETH_HOLDINGS, DFDV_SOL_HOLDINGS } from '@/lib/constants';
+import { ASSET_RATES, DIVIDEND_RESERVE, STRATEGY_BTC_HOLDINGS, STRIVE_BTC_HOLDINGS, BITMINE_ETH_HOLDINGS, DFDV_SOL_HOLDINGS } from '@/lib/constants';
 
 
 // The scan keeps DIVIDEND_RESERVE.STRC (lib/constants.js) up to date from Strategy's weekly 8-K, so the
@@ -133,7 +133,7 @@ const CONTENT = {
       <>
         <p>DFDV describes a &quot;capital flywheel&quot;: raise money through CHAD, buy SOL, earn staking yield, repeat. It holds {DFDV_SOL_HOLDINGS} SOL and discloses staking yields of 7–8% in 2025. The filings are careful <em>not</em> to promise that staking income will fund the dividend directly.</p>
         <p>CHAD proceeds and the $300m ATM programme are earmarked mainly for buying more SOL. Dividends are paid from whatever capital is legally available at the time.</p>
-        <p>The dedicated cushion is a <strong>12-month dividend reserve</strong>: <strong>{DIVIDEND_RESERVE.CHAD.display}</strong> put aside at closing, enough for a full year at 13%. It isn&apos;t topped up if the rate rises or more shares are sold, and in an insolvency creditors could still reach it.</p>
+        <p>The dedicated cushion is a <strong>12-month dividend reserve</strong>: <strong>{DIVIDEND_RESERVE.CHAD.display}</strong> put aside at closing, enough for a full year at the original 13% rate, or about {Math.round(12 * 13 / ASSET_RATES.CHAD)} months at today&apos;s {ASSET_RATES.CHAD}%. It isn&apos;t topped up if the rate rises or more shares are sold, and in an insolvency creditors could still reach it.</p>
       </>
     ),
   },
@@ -195,7 +195,7 @@ for (const [t, v] of Object.entries(STRAT_SERIES)) CONTENT[t] = { ...v, diagram:
 CONTENT.SATS = {
   blog: [['strive-capital-structure', "Strive's capital structure"]],
   diagram: <CapitalPyramid ticker="SATS" />,
-  above: <p><strong>SATA</strong> (13% variable, about $1.4bn outstanding) ranks above SATS, and Strive reported no debt at 9 October 2026. The prospectus says any debt Strive takes on later would also rank ahead, and it does not stop Strive issuing more stock that ranks equal to or above SATS.</p>,
+  above: <p><strong>SATA</strong> ({ASSET_RATES.SATA}% variable, about $1.4bn outstanding) ranks above SATS, and Strive reported no debt at 9 October 2026. The prospectus says any debt Strive takes on later would also rank ahead, and it does not stop Strive issuing more stock that ranks equal to or above SATS.</p>,
   below: <p><strong>ASST common stock</strong> ranks below SATS: it absorbs losses first and is paid last.</p>,
   financing: <p>At closing, due on 20 October 2026, Strive says it will add $22.50 per SATS share to its dividend reserve, 18 months of the 15% dividend (about $157.5m on 7 million shares). It plans to use the net proceeds for general corporate purposes, including buying bitcoin and repurchasing common stock or SATA. All of this is from Strive&apos;s 424B5 prospectus supplement dated 15 October 2026.</p>,
 };

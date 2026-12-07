@@ -33,7 +33,7 @@ async function getLiveData() {
   const entries = await Promise.all(VALID_TICKERS.map(async ticker => {
     const q = await getStockQuote(ticker).catch(() => null);
     return [ticker, {
-      yield: q?.dividendYield ?? ASSET_RATES[ticker],
+      yield: ASSET_RATES[ticker], // announced rate; Yahoo's trailing yield is unreliable
       price: q?.price ?? null,
     }];
   }));

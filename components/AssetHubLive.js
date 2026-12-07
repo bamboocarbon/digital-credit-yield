@@ -17,8 +17,8 @@ export default function AssetHubLive({ ticker }) {
 
   const par = PAR_VALUE[ticker] ?? 100;
   const annualDividendDollars = ASSET_RATES[ticker] * (par / 100);
-  const displayYield   = data?.dividendYield ?? ASSET_RATES[ticker];
-  const yieldIsLive    = data?.dividendYield != null;
+  // Always the issuer's announced rate. Yahoo's trailing yield is badly wrong for these (e.g. 0.65% for CHAD).
+  const displayYield   = ASSET_RATES[ticker];
   const effectiveYield = data?.price != null
     ? (annualDividendDollars / data.price) * 100
     : ASSET_RATES[ticker];
@@ -36,7 +36,7 @@ export default function AssetHubLive({ ticker }) {
             {displayYield.toFixed(2)}<span style={{ fontFamily: "Arial, Helvetica, sans-serif", fontSize: '0.8em' }}>%</span>
           </p>
           <p className="text-xs mt-1" style={{ color: 'var(--text-muted)' }}>
-            {yieldIsLive ? 'Trailing 12-month (Yahoo Finance)' : 'Announced rate (issuer disclosed)'}
+            Announced rate (issuer disclosed)
           </p>
         </div>
 

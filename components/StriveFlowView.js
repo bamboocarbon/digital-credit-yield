@@ -1,5 +1,6 @@
 'use client';
 
+import { ASSET_RATES } from '@/lib/constants';
 import { useEffect, useMemo, useState } from 'react';
 import { FlowLegend, FlowStackedChart, fmtMoney as fmt, monthYear } from '@/components/FlowChartParts';
 
@@ -101,7 +102,7 @@ export default function StriveFlowView() {
           <tbody>
             <tr style={{ borderBottom: '1px solid var(--border)' }}>
               <td className="text-left px-3 py-2 font-bold">SATA</td>
-              <td className={td} style={{ color: 'var(--text-muted)' }}>13.00%</td>
+              <td className={td} style={{ color: 'var(--text-muted)' }}>{ASSET_RATES.SATA.toFixed(2)}%</td>
               <td className={td}>{a.offerings ? fmt(a.offerings) : '—'} {a.first && <span style={{ color: 'var(--text-muted)' }}>· {monthYear(a.first)}</span>}</td>
               <td className={td}>{a.atm ? fmt(a.atm) : '—'}</td>
               {anyBb && <td className={td}>{bbCell(bbA)}</td>}

@@ -21,8 +21,8 @@ export default function ProjectorTool({ initialStock, liveYields, livePrices }) 
       <h1 className="text-2xl sm:text-3xl font-bold mb-4 text-center">Growth Projector</h1>
       <StockSelector selected={stock} onSelect={selectStock} />
       <p className="mb-3 text-sm leading-6 max-w-3xl mx-auto text-center" style={{ color: 'var(--text-muted)' }}>
-        Model your future income and portfolio growth from holding {stock}. The yield is pre-filled from
-        live market data, so just set an investment amount and a time horizon — every input recalculates
+        Model your future income and portfolio growth from holding {stock}. The yield is pre-filled with the
+        issuer&apos;s announced rate, so just set an investment amount and a time horizon — every input recalculates
         instantly. Switch reinvestment on to see how compounding the dividends changes the outcome over
         longer periods, and compare the result against {stock === 'MORE' ? 'UK gilts' : 'US Treasuries'} and a savings account side by side.
       </p>
