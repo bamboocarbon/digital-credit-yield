@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:55:30.514Z",
+ "generatedAt": "2026-12-09T13:55:29.981Z",
  "windowDays": 14,
  "errors": [],
  "sec": {
@@ -8,12 +8,12 @@
    "MSTR": 2,
    "ASST": 3,
    "BMNR": 3,
-   "DFDV": 7
+   "DFDV": 8
   }
  },
  "swc": {
   "ok": true,
-  "items": 5
+  "items": 4
  },
  "counts": {
   "ok": true,
