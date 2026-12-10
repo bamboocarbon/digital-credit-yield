@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "stories": [
+    {
+      "ticker": "MORE",
+      "top": true,
+      "headline": "Smarter Web Company repays Coinbase facility, then resumes bitcoin buying",
+      "body": "The Smarter Web Company sold 805 bitcoin for about £27.5 million on 7 December to repay its Coinbase credit facility in full, removing all collateralised debt. The board said future capital would come solely from its Ordinary and MORE Preferred shares. On 10 December the company resumed buying, adding 8.72 bitcoin for £339,174, funded by Ordinary Shares ATM sales, taking holdings to 2,108.72 BTC.",
+      "sourceLabel": "SWC RNS, 7 & 10 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/repayment-of-coinbase-facility-and-bitcoin-sale/9910974"
+    },
+    {
+      "ticker": "STRC",
+      "headline": "Strategy buys 500 more bitcoin, continues STRC buybacks",
+      "body": "Strategy added 500 bitcoin for about $24.1 million (average $48,270) in the week to 6 December, taking its total to 853,000 BTC. The company also repurchased 3,033,157 STRC shares for $292.7 million, funded by MSTR share sales, under its preferred buyback programme. Its USD Reserve backing preferred dividends stood at $3.70 billion.",
+      "sourceLabel": "Strategy 8-K, 7 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+    },
+    {
+      "ticker": "SATA",
+      "headline": "Strive director resigns as board shrinks; bitcoin buying continues",
+      "body": "Strive director Arshia Sarkhani resigned from the board effective 30 November, reducing it from ten to nine members; the company said the move was unrelated to any disagreement. Strive also disclosed bitcoin purchases totalling about 758.2 BTC across two weeks, taking holdings to 44,210.2 BTC, while continuing ATM sales under its SATA and SATS preferred programmes.",
+      "sourceLabel": "Strive 8-K, 30 Nov & 7 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm"
+    },
+    {
+      "ticker": "BMNP",
+      "headline": "Bitmine declares 13 more BMNP dividends, authorises $385m buyback",
+      "body": "Bitmine Immersion Technologies declared thirteen further BMNP dividends, covering record dates from 24 December 2026 to 16 March 2027, and its board authorised a new programme to buy back up to $385 million of BMNP preferred shares. Ethereum holdings grew by 8,623 ETH over the week to reach 6,101,827 ETH, with 5,227,037 ETH staked via MAVAN.",
+      "sourceLabel": "Bitmine 8-K, 7 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/form8-k.htm"
+    },
+    {
+      "ticker": "CHAD",
+      "headline": "DeFi Development Corp extends SOL growth streak as CHAD hits 45th payment",
+      "body": "DeFi Development Corp. grew its SOL and SOL-equivalent treasury by 4,918 to 2,633,717, its thirteenth consecutive week of growth. CHAD, its Variable Rate Series C preferred, made its 45th consecutive business-day dividend payment on 7 December at its current 14.00% annualised rate on its $10 stated amount.",
+      "sourceLabel": "DeFi Development Corp 8-K, 7 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000199/dfdv-20261207.htm"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "+500 BTC", "total": "853,000 BTC" },
+    "SATA": { "change": "+758.2 BTC", "total": "44,210.2 BTC" },
+    "BMNP": { "change": "+8,623 ETH", "total": "6,101,827 ETH" },
+    "CHAD": { "change": "+4,918 SOL", "total": "2,633,717 SOL" },
+    "MORE": { "change": "-796.28 BTC", "total": "2,108.72 BTC" }
+  }
+}
