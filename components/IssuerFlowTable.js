@@ -22,7 +22,7 @@ function totalsOf(weekly) {
   return { offerings, atm, total: offerings + atm, first: weekly[0]?.date ?? null, lastAtm };
 }
 
-export default function IssuerFlowTable({ ticker, dataKey, rate, unit = '$', buybackKey }) {
+export default function IssuerFlowTable({ ticker, dataKey, rate, unit = '$', buybackKey, raisedLabel = 'ATM raised', lastRaisedLabel = 'Last ATM sale' }) {
   const [weekly, setWeekly] = useState(null);
   const [buybacks, setBuybacks] = useState(null);
   useEffect(() => {
@@ -46,10 +46,10 @@ export default function IssuerFlowTable({ ticker, dataKey, rate, unit = '$', buy
             <th className="text-left font-medium px-3 py-2">Product</th>
             <th className={th}>Rate</th>
             <th className={th}>IPO &amp; follow-on</th>
-            <th className={th}>ATM raised</th>
+            <th className={th}>{raisedLabel}</th>
             <th className={th}>Buybacks</th>
             <th className={th}>Net total</th>
-            <th className={th}>Last ATM sale</th>
+            <th className={th}>{lastRaisedLabel}</th>
           </tr>
         </thead>
         <tbody>

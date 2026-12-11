@@ -13,7 +13,7 @@ const TICKERS = [
   { ticker: 'SATA', title: 'Strive', label: 'SATA + SATS', color: '#3b82f6', meta: `SATA IPO Nov 2025 · ${ASSET_RATES.SATA.toFixed(2)}% · SATS IPO Oct 2026 · 15.00%`, dataKey: 'sataWeekly', Chart: SATAMoneyFlowChart },
   { ticker: 'BMNP', label: 'Bitmine Preferred', color: '#fde047', meta: 'IPO Jun 2026 · 9.50% · ATM programme TBC', rate: '9.50%', dataKey: 'bmnpWeekly', buybackKey: 'bmnpBuybacks', Chart: BMNPMoneyFlowChart, pendingNote: 'Listed Jun 16, 2026 — capital flow data pending' },
   { ticker: 'CHAD', label: 'DeFi Development Preferred', color: '#7f1d1d', meta: `IPO Sep 2026 · ${ASSET_RATES.CHAD.toFixed(2)}% · $10 par`, rate: `${ASSET_RATES.CHAD.toFixed(2)}%`, dataKey: 'chadWeekly', buybackKey: 'chadBuybacks', Chart: CHADMoneyFlowChart, pendingNote: 'Listed Sep 8, 2026 — capital flow data pending' },
-  { ticker: 'MORE', label: 'Smarter Web Preferred', color: '#a855f7', meta: `IPO Oct 2026 · ${ASSET_RATES.MORE.toFixed(2)}% · £ sterling · LSE`, rate: `${ASSET_RATES.MORE.toFixed(2)}%`, dataKey: 'moreWeekly', buybackKey: 'moreBuybacks', Chart: MOREMoneyFlowChart, unit: '£', pendingNote: 'Admitted Oct 14, 2026 — capital flow data pending' },
+  { ticker: 'MORE', label: 'Smarter Web Preferred', color: '#a855f7', meta: `IPO Oct 2026 · ${ASSET_RATES.MORE.toFixed(2)}% · £ sterling · LSE`, rate: `${ASSET_RATES.MORE.toFixed(2)}%`, dataKey: 'moreWeekly', buybackKey: 'moreBuybacks', Chart: MOREMoneyFlowChart, unit: '£', pendingNote: 'Admitted Oct 14, 2026 — capital flow data pending', raisedLabel: 'ATM & treasury sales', lastRaisedLabel: 'Last sale' },
 ];
 
 function fmt(v, unit = '$') {
@@ -117,7 +117,7 @@ export default function MoneyFlowSelector() {
         </div>
         <p className="text-xs mb-4" style={{ color: 'var(--text-muted)' }}>{active.meta}</p>
         <active.Chart />
-        {active.rate && <IssuerFlowTable ticker={active.ticker} dataKey={active.dataKey} rate={active.rate} unit={active.unit} buybackKey={active.buybackKey} />}
+        {active.rate && <IssuerFlowTable ticker={active.ticker} dataKey={active.dataKey} rate={active.rate} unit={active.unit} buybackKey={active.buybackKey} raisedLabel={active.raisedLabel} lastRaisedLabel={active.lastRaisedLabel} />}
       </div>
       )}
     </>
