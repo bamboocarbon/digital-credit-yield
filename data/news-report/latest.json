@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "stories": [
+    {
+      "ticker": "MORE",
+      "headline": "Smarter Web Company funds bitcoin buy by selling treasury shares for the first time",
+      "body": "The Smarter Web Company bought 0.59 bitcoin for £21,548 (average £36,769) on 11 December, taking its holdings to 2,109.30 BTC. The purchase was funded by selling 250 MORE preferred shares out of treasury at £86.50 each, a method the company has not used before and separate from its Tennyson Capital market-sales facility, which sold no shares that week. Following the sale, 106,347 of the 211,112 MORE shares in issue are entitled to the dividend.",
+      "sourceLabel": "SWC RNS, 11 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/bitcoin-purchase-and-more-treasury-shares-update/9920503"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "No update announced", "total": "853,000 BTC" },
+    "SATA": { "change": "No update announced", "total": "44,210.2 BTC" },
+    "BMNP": { "change": "No update announced", "total": "6,101,827 ETH" },
+    "CHAD": { "change": "No update announced", "total": "2,633,717 SOL" },
+    "MORE": { "change": "+0.59 BTC", "total": "2,109.30 BTC" }
+  }
+}
