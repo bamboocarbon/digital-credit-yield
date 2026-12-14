@@ -2,8 +2,15 @@
   "date": "2026-12-14",
   "stories": [
     {
-      "ticker": "STRC",
+      "ticker": "MORE",
       "top": true,
+      "headline": "Smarter Web Company sells 805 Bitcoin to repay Coinbase facility in full",
+      "body": "The Smarter Web Company sold 805 Bitcoin for roughly £27.5 million and used the proceeds to repay its Coinbase credit facility in full, removing its only collateralised debt. Holdings fell to 2,100 Bitcoin before small purchases took the total back to 2,109.30 by 11 December. The board says growth will now rely solely on its Ordinary and Preferred (MORE) share capital.",
+      "sourceLabel": "SWC RNS, 7 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/repayment-of-coinbase-facility-and-bitcoin-sale/9910974"
+    },
+    {
+      "ticker": "STRC",
       "headline": "Strategy raises preferred buyback authorisation to $5 billion",
       "body": "Strategy increased the authorised size of its digital credit securities repurchase programme from $4.0 billion to $5.0 billion. In the week to 13 December it repurchased 3,341,810 STRC shares for $307.2 million and bought 500 Bitcoin for $23.8 million, both funded by MSTR share sales. Total Bitcoin holdings reached 853,500.",
       "sourceLabel": "MSTR 8-K, 14 Dec",
@@ -11,8 +18,8 @@
     },
     {
       "ticker": "SATA",
-      "headline": "Strive buys 768 Bitcoin as cash reserve falls to $425.3 million",
-      "body": "Strive purchased 768 Bitcoin at an average price of $45,620, taking its holdings to 44,310 Bitcoin. Cash and cash equivalents fell by $28.9 million to $425.3 million over the week, as the company continued at-the-market sales of its Class A common stock and SATS preferred shares.",
+      "headline": "Strive discloses about 100 Bitcoin of new buying, cash reserve falls to $425.3 million",
+      "body": "Strive's holdings reached 44,310 Bitcoin in the week to 11 December at an average price of $45,620 a coin, though most of the 768 Bitcoin cited in the filing had already been disclosed on 7 December; roughly 100 Bitcoin of it was newly reported. Cash and cash equivalents fell by $28.9 million to $425.3 million, as the company continued at-the-market sales of its Class A common stock and SATS preferred shares.",
       "sourceLabel": "ASST 8-K, 14 Dec",
       "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026078732/asst-20261214.htm"
     },
@@ -32,25 +39,10 @@
     }
   ],
   "holdings": {
-    "STRC": {
-      "change": "+500 BTC",
-      "total": "853,500 BTC"
-    },
-    "SATA": {
-      "change": "+768 BTC",
-      "total": "44,310 BTC"
-    },
-    "BMNP": {
-      "change": "+7,578 ETH",
-      "total": "6,109,405 ETH"
-    },
-    "CHAD": {
-      "change": "+5,249 SOL",
-      "total": "2,638,966 SOL"
-    },
-    "MORE": {
-      "change": "No update announced",
-      "total": "2,109.30 BTC"
-    }
+    "STRC": { "change": "+500 BTC", "total": "853,500 BTC" },
+    "SATA": { "change": "+768 BTC (incl. ~100 BTC newly disclosed)", "total": "44,310 BTC" },
+    "BMNP": { "change": "+7,578 ETH", "total": "6,109,405 ETH" },
+    "CHAD": { "change": "+5,249 SOL", "total": "2,638,966 SOL" },
+    "MORE": { "change": "-795.7 BTC net (805 BTC sold 7 Dec; 9.31 BTC bought back 10-11 Dec)", "total": "2,109.30 BTC" }
   }
 }
