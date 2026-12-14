@@ -2,15 +2,8 @@
   "date": "2026-12-14",
   "stories": [
     {
-      "ticker": "MORE",
-      "top": true,
-      "headline": "Smarter Web Company sells 805 Bitcoin to repay Coinbase facility in full",
-      "body": "The Smarter Web Company sold 805 Bitcoin for roughly £27.5 million and used the proceeds to repay its Coinbase credit facility in full, removing its only collateralised debt. Holdings fell to 2,100 Bitcoin before small purchases took the total back to 2,109.30 by 11 December. The board says growth will now rely solely on its Ordinary and Preferred (MORE) share capital.",
-      "sourceLabel": "SWC RNS, 7 Dec",
-      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/repayment-of-coinbase-facility-and-bitcoin-sale/9910974"
-    },
-    {
       "ticker": "STRC",
+      "top": true,
       "headline": "Strategy raises preferred buyback authorisation to $5 billion",
       "body": "Strategy increased the authorised size of its digital credit securities repurchase programme from $4.0 billion to $5.0 billion. In the week to 13 December it repurchased 3,341,810 STRC shares for $307.2 million and bought 500 Bitcoin for $23.8 million, both funded by MSTR share sales. Total Bitcoin holdings reached 853,500.",
       "sourceLabel": "MSTR 8-K, 14 Dec",
@@ -43,6 +36,6 @@
     "SATA": { "change": "+768 BTC (incl. ~100 BTC newly disclosed)", "total": "44,310 BTC" },
     "BMNP": { "change": "+7,578 ETH", "total": "6,109,405 ETH" },
     "CHAD": { "change": "+5,249 SOL", "total": "2,638,966 SOL" },
-    "MORE": { "change": "-795.7 BTC net (805 BTC sold 7 Dec; 9.31 BTC bought back 10-11 Dec)", "total": "2,109.30 BTC" }
+    "MORE": { "change": "+9.31 BTC", "total": "2,109.30 BTC" }
   }
 }
