@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "stories": [
+    {
+      "ticker": "MORE",
+      "top": true,
+      "headline": "Smarter Web Company sells 805 Bitcoin to repay Coinbase facility in full",
+      "body": "The Smarter Web Company sold 805 Bitcoin for roughly £27.5 million and used the proceeds to repay its Coinbase credit facility in full, removing its only collateralised debt. Holdings fell to 2,100 Bitcoin before small purchases took the total back to 2,109.30 by 11 December. The board says growth will now rely solely on its Ordinary and Preferred (MORE) share capital.",
+      "sourceLabel": "SWC RNS, 7 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/repayment-of-coinbase-facility-and-bitcoin-sale/9910974"
+    },
+    {
+      "ticker": "STRC",
+      "headline": "Strategy raises preferred buyback authorisation to $5 billion",
+      "body": "Strategy increased the authorised size of its digital credit securities repurchase programme from $4.0 billion to $5.0 billion. In the week to 13 December it repurchased 3,341,810 STRC shares for $307.2 million and bought 500 Bitcoin for $23.8 million, both funded by MSTR share sales. Total Bitcoin holdings reached 853,500.",
+      "sourceLabel": "MSTR 8-K, 14 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm"
+    },
+    {
+      "ticker": "SATA",
+      "headline": "Strive buys 768 Bitcoin as cash reserve falls to $425.3 million",
+      "body": "Strive purchased 768 Bitcoin at an average price of $45,620, taking its holdings to 44,310 Bitcoin. Cash and cash equivalents fell by $28.9 million to $425.3 million over the week, as the company continued at-the-market sales of its Class A common stock and SATS preferred shares.",
+      "sourceLabel": "ASST 8-K, 14 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026078732/asst-20261214.htm"
+    },
+    {
+      "ticker": "BMNP",
+      "headline": "Bitmine authorises $385 million BMNP buyback programme",
+      "body": "Bitmine's board authorised a new repurchase programme for up to $385 million of its 9.50% BMNP preferred stock, alongside its usual weekly Ethereum update; no shares have yet been bought under it. The company separately repurchased 10.266 million BMNR common shares for about $121 million. Ethereum holdings reached 6,109,405 ETH, with 86% staked via its MAVAN platform.",
+      "sourceLabel": "BMNR 8-K, 14 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/form8-k.htm"
+    },
+    {
+      "ticker": "CHAD",
+      "headline": "DeFi Development Corp marks 50th straight CHAD dividend, 14th week of SOL growth",
+      "body": "DeFi Development Corp added 5,249 SOL over the past week, taking holdings to 2,638,966 and extending its run to 14 consecutive weeks of treasury growth. The company also marked its 50th consecutive business-day dividend payment on the CHAD preferred stock, which currently carries a 14.00% annual rate.",
+      "sourceLabel": "DFDV 8-K, 14 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000208/dfdv-20261214.htm"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "+500 BTC", "total": "853,500 BTC" },
+    "SATA": { "change": "+768 BTC", "total": "44,310 BTC" },
+    "BMNP": { "change": "+7,578 ETH", "total": "6,109,405 ETH" },
+    "CHAD": { "change": "+5,249 SOL", "total": "2,638,966 SOL" },
+    "MORE": { "change": "-795.7 BTC (net of 805 sold, 9.31 bought back)", "total": "2,109.30 BTC" }
+  }
+}
