@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "stories": [
+    {
+      "ticker": "SATA",
+      "top": true,
+      "headline": "Strive raises SATA dividend rate to 13.50% from January",
+      "body": "Strive's board raised the annual dividend rate on its SATA preferred stock from 13.25% to 13.50%, effective for dividend periods beginning 1 January 2027. The company also declared daily dividends for SATA and its newer SATS preferred stock through 31 March 2027; SATS's own rate remains unchanged at 15.00%.",
+      "sourceLabel": "ASST 8-K, 15 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026079055/asst-20261215.htm"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "No update announced", "total": "853,500 BTC" },
+    "SATA": { "change": "No update announced", "total": "44,310 BTC" },
+    "BMNP": { "change": "No update announced", "total": "6,109,405 ETH" },
+    "CHAD": { "change": "No update announced", "total": "2,638,966 SOL" },
+    "MORE": { "change": "No update announced", "total": "2,109.30 BTC" }
+  }
+}
