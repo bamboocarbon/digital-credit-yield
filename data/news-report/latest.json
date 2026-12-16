@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "stories": [
+    {
+      "ticker": "STRC",
+      "top": true,
+      "headline": "Strategy declares first-ever daily dividends for STRF, STRK and STRD",
+      "body": "Strategy's board declared calendar-day dividends on STRF, STRK and STRD for January 2027, the first daily payments on these three preferreds, implementing the shareholder vote approved on 28 October 2026. The first payment is due 4 January 2027. STRC's rate was held at 12.00% for January, continuing daily payments that began 1 November 2026.",
+      "sourceLabel": "Strategy 8-K, 16 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm"
+    },
+    {
+      "ticker": "SATA",
+      "headline": "Strive raises SATA rate to 13.50%, declares first SATS dividends",
+      "body": "Strive's board raised SATA's annual dividend rate to 13.50%, effective for periods from 1 January 2027, up from 13.25%. The company also declared its first-ever cash dividends on the SATS preferred, covering January to March 2027 at the stated 15.00% rate. Strive separately bought 768 bitcoin in the week to 11 December, taking its holdings to 44,310 BTC.",
+      "sourceLabel": "Strive 8-K, 15 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026079055/asst-20261215.htm"
+    },
+    {
+      "ticker": "BMNP",
+      "headline": "Bitmine's ether holdings reach 6.11 million tokens",
+      "body": "Bitmine Immersion Technologies added 7,578 ETH in the week to 13 December, taking holdings to 6,109,405 ETH, about 4.99% of supply. Separately, Bitmine repurchased 10.27 million of its own common shares for roughly $121m. The board has authorised up to $385m to buy back BMNP preferred shares, though the company says it has not yet bought any.",
+      "sourceLabel": "Bitmine press release, 14 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/ex99-1.htm"
+    },
+    {
+      "ticker": "CHAD",
+      "headline": "DeFi Development extends SOL streak, declares January CHAD dividend",
+      "body": "DeFi Development Corp added 5,249 SOL in the week to 11 December, extending its treasury to 2,638,966 SOL and its 14th straight week of growth. CHAD completed its 50th consecutive daily dividend payment on 14 December, and the board declared January 2027's daily dividend at the current 14.00% rate.",
+      "sourceLabel": "DeFi Development Corp 8-K, 14-15 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000208/dfdv-20261214.htm"
+    },
+    {
+      "ticker": "MORE",
+      "headline": "Smarter Web resumes small bitcoin purchase, MORE dividend holds at 12%",
+      "body": "The Smarter Web Company bought 0.59 bitcoin on 11 December, funded by a further sale of MORE preferred shares held in treasury, taking total holdings to 2,109.30 BTC. The weekly MORE dividend continues at a 12% annual rate, with £0.2301 per share due for the week to 18 December.",
+      "sourceLabel": "SWC RNS, 11 & 15 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/bitcoin-purchase-and-more-treasury-shares-update/9920503"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "+500 BTC", "total": "853,500 BTC" },
+    "SATA": { "change": "+768 BTC", "total": "44,310 BTC" },
+    "BMNP": { "change": "+7,578 ETH", "total": "6,109,405 ETH" },
+    "CHAD": { "change": "+5,249 SOL", "total": "2,638,966 SOL" },
+    "MORE": { "change": "+0.59 BTC", "total": "2,109.30 BTC" }
+  }
+}
