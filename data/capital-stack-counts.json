@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T13:55:40.429Z",
+ "generatedAt": "2026-12-17T14:32:27.482Z",
  "strategy": {
   "ledger": {
    "counts": {
@@ -80,7 +80,7 @@
    "headline": "First day of dealings in Preferred Shares",
    "note": "ATM-facility shares are issued to Tennyson to sell into the market; they exist but may not be sold yet.",
    "atmSold": 25,
-   "sold": 106097,
+   "sold": 106347,
    "atmSalesLedger": {
     "entries": [
      {
@@ -97,7 +97,7 @@
      }
     ]
    },
-   "repurchased": 5040,
+   "repurchased": 4790,
    "buybackLedger": {
     "entries": [
      {
@@ -115,6 +115,15 @@
       "shares": 3265,
       "price": 77.5,
       "consideration": 253925
+     },
+     {
+      "key": "2026-12-11|Bitcoin Purchase and MORE Treasury Shares Update",
+      "date": "2026-12-11",
+      "tradeDate": "2026-12-11",
+      "shares": -250,
+      "price": 86.5,
+      "consideration": null,
+      "resale": true
      }
     ]
    }

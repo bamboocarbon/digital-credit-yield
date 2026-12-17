@@ -152,7 +152,17 @@ export function parsePreferredAtmSales(items, atmFacility, prevLedger) {
 // the 1,775 Preferred Shares held in treasury". Each RNS is applied once to a ledger ({ key, date, tradeDate, shares,
 // price, consideration }); treasury shares are no longer held by investors, so they come off `sold` (the pyramid
 // count), and the money-flow page draws each week's consideration as a red bar below zero (moreBuybackRows).
-// A buyback RNS that matches no known wording, or a stated treasury total that disagrees with the ledger, is warned.
+//
+// SWC can also sell shares back OUT of treasury — e.g. "Bitcoin Purchase and MORE Treasury Shares Update", 11 Dec
+// 2026: "the Company sold 250 MORE preferred shares ... from treasury at a price of £86.50 per Preferred Share ...
+// Following the sale, 106,347 of the 211,112 Preferred Shares in issue are entitled to receive the dividend ... 4,790
+// Preferred Shares are held in treasury" (down from 5,040). These resales are booked as entries with NEGATIVE shares
+// in the same ledger, so `repurchased` (treasury) and `sold` net back correctly — but with `consideration: null`
+// always, regardless of what the RNS states, so moreBuybackRows (which only reads positive consideration) never
+// treats a resale as buyback spend; its £ impact belongs on the capital-raised side (SEED_MORE_WEEKLY in
+// lib/moneyFlowStore.js), which the scan adds by hand, since it's a sale, not a purchase.
+//
+// A buyback/resale RNS that matches no known wording, or a stated treasury total that disagrees with the ledger, is warned.
 const DMY = s => { const m = s?.match(/(\d{1,2}) ([A-Z][a-z]+) (\d{4})/); return m && MONTHS[m[2]] ? `${m[3]}-${String(MONTHS[m[2]]).padStart(2, '0')}-${m[1].padStart(2, '0')}` : null; };
 export function parsePreferredBuybacks(items, prevLedger) {
   const entries = [...(prevLedger?.entries ?? [])];
@@ -162,13 +172,22 @@ export function parsePreferredBuybacks(items, prevLedger) {
   for (const it of sorted) {
     if (it.date <= ADMISSION) continue;
     const t = (it.text ?? '').replace(/\s+/g, ' ');
-    const isBuyback = /Preferred Shares? (?:Buy ?back|Repurchase)/i.test(it.headline ?? '') ||
-      /(?:purchased|bought back|repurchased) [\d,]+ (?:of its )?(?:MORE )?Preferred Shares/i.test(t);
-    if (!isBuyback) continue;
+    const isResale = /\bsold\b [\d,]+ (?:of its )?(?:MORE )?[Pp]referred [Ss]hares?[^.]{0,120}from treasury/i.test(t);
+    const isBuyback = !isResale && (/Preferred Shares? (?:Buy ?back|Repurchase)/i.test(it.headline ?? '') ||
+      /(?:purchased|bought back|repurchased) [\d,]+ (?:of its )?(?:MORE )?Preferred Shares/i.test(t));
+    if (!isBuyback && !isResale) continue;
     const key = `${it.date}|${(it.headline ?? '').slice(0, 60)}`;
     const held = t.match(/([\d,]+) Preferred Shares (?:are |now )?held in treasury/i);
     if (held) treasury = num(held[1]);
     if (entries.some(e => e.key === key)) continue;
+    if (isResale) {
+      const sold = t.match(/\bsold\b ([\d,]+) (?:of its )?(?:MORE )?[Pp]referred [Ss]hares?[^.]{0,120}from treasury/i);
+      if (!sold) { warnings.push(`SWC RNS ${key}: looks like a MORE treasury resale but matched no known wording — check MORE treasury shares by hand.`); continue; }
+      const shares = num(sold[1]);
+      const price = t.match(/(?:at a |average )?price of £\s?([\d,]+(?:\.\d+)?) per (?:MORE )?Preferred Share/i);
+      entries.push({ key, date: it.date, tradeDate: it.date, shares: -shares, price: price ? num(price[1]) : null, consideration: null, resale: true });
+      continue;
+    }
     const bought = t.match(/(?:on (\d{1,2} [A-Z][a-z]+ \d{4}),? )?(?:it |the Company )?(?:purchased|bought back|repurchased) ([\d,]+) (?:of its )?(?:MORE )?Preferred Shares/i);
     if (!bought) { warnings.push(`SWC RNS ${key}: looks like a MORE buyback but matched no known wording — check MORE treasury shares by hand.`); continue; }
     const shares = num(bought[2]);
