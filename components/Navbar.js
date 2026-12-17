@@ -10,6 +10,7 @@ const links = [
   { label: 'Home', href: '/' },
   { label: 'Hub', href: '/strc', hub: true },
   { label: 'Money Flow', href: '/money-flow' },
+  { label: 'News', href: '/news' },
   { label: 'Thoughts', href: '/thought-of-the-day' },
   { label: 'Blog', href: '/blog' },
   { label: 'About Me', href: '/about' },

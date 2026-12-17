@@ -19,19 +19,26 @@ function formatDate(dateStr) {
 
 export default function LatestNews() {
   const [items, setItems] = useState([]);
+  const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
-    fetch('/api/news')
+    // Homepage shows only the last 7 days; older stories live in the news calendar.
+    fetch('/api/news?days=7')
       .then(r => r.json())
-      .then(data => setItems([...data].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10)))
-      .catch(() => {});
+      .then(data => setItems([...data].sort((a, b) => b.date.localeCompare(a.date))))
+      .catch(() => {})
+      .finally(() => setLoaded(true));
   }, []);
 
-  if (items.length === 0) return null;
+  if (!loaded) return null;
 
   return (
     <section className="mb-12">
-      <h2 className="text-2xl font-bold mb-6">Latest News</h2>
+      <h2 className="text-2xl font-bold mb-2"><a href="/news" style={{ color: 'inherit', textDecoration: 'none' }}>Latest News</a></h2>
+      <p className="text-sm mb-6" style={{ color: 'var(--text-muted)' }}>The last 7 days. <a href="/news" style={{ color: 'var(--accent-gold)' }}>Older news is in the news calendar →</a></p>
+      {items.length === 0 && (
+        <p className="text-sm mb-4" style={{ color: 'var(--text-muted)' }}>No new company news in the last 7 days.</p>
+      )}
       <div className="space-y-4">
         {items.map(item => {
           const tc = TAG_COLORS[item.tag] || TAG_COLORS.Market;
@@ -65,6 +72,7 @@ export default function LatestNews() {
           );
         })}
       </div>
+      <p className="mt-5 text-sm"><a href="/news" style={{ color: 'var(--accent-gold)' }}>Browse older news in the calendar →</a></p>
     </section>
   );
 }

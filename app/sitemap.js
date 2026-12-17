@@ -32,6 +32,7 @@ export default function sitemap() {
     // MORE's gilts comparison has its own canonical (?stock=more) and MORE-specific title, so it's a distinct indexable URL
     { url: `${base}/vs-treasuries?stock=more`, lastModified: '2026-10-14', changeFrequency: 'monthly', priority: 0.6 },
     // Weekly — money flow updates on new payments
+    { url: `${base}/news`,                lastModified: now,          changeFrequency: 'daily',   priority: 0.6 },
     { url: `${base}/money-flow`,          lastModified: now,          changeFrequency: 'weekly',  priority: 0.7 },
     { url: `${base}/blog`,                lastModified: now,          changeFrequency: 'weekly',  priority: 0.7 },
     // Rarely-changing pages — fix dates, update manually when content changes

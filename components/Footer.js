@@ -2,6 +2,7 @@ import Link from 'next/link';
 
 const footerLinks = [
   { label: 'Money Flow', href: '/money-flow' },
+  { label: 'News', href: '/news' },
   { label: 'Thought of the Day', href: '/thought-of-the-day' },
   { label: 'FAQ', href: '/faq' },
   { label: 'Risks', href: '/risks' },

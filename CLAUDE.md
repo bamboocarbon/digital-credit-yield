@@ -125,7 +125,7 @@ material news. On a run with nothing material, write no report and say so in the
   "date": "2026-12-07",
   "stories": [
     { "ticker": "MORE", "top": true, "headline": "Short headline", "body": "Two to four factual sentences.",
-      "sourceLabel": "SWC RNS, 7 Dec", "sourceUrl": "https://..." }
+      "announced": "2026-12-07", "sourceLabel": "SWC RNS, 7 Dec", "sourceUrl": "https://..." }
   ],
   "holdings": {
     "STRC": { "change": "+500 BTC", "total": "853,000 BTC" },
@@ -138,6 +138,16 @@ material news. On a run with nothing material, write no report and say so in the
 ```
 
 Rules for the report, which is meant for publication:
+- **Only news first announced today. Never repeat earlier news from the week.** Each report covers filings and
+  announcements published since the previous scan, nothing older. Every story needs `announced` (the date the filing or
+  announcement was published): the report date, or the day before for something filed after yesterday's scan. A weekly
+  purchase, buyback authorisation or dividend that an earlier report (or the homepage) already covered is NOT news again,
+  even if a later filing restates it. Before writing, read what was already reported: `curl -s https://www.digitalcredityield.com/api/news?days=7`
+  and the earlier `claude/news-report-*` branches (`git fetch origin 'claude/news-report-*'`, then `git show <branch>:data/news-report/latest.json`).
+  Drop any story whose source link is already there. If a restating filing adds one genuinely new fact, report only that fact.
+  The pipeline also strips repeats by source link, and the report is not built if `announced` is older than yesterday.
+  If nothing new was announced today, write no report. `holdings` is still the latest weekly total for each issuer
+  and may repeat; use "No update announced" as `change` when it did not change today.
 - Work from the filings and the scan's full findings, not from a shortened summary. Check each of the
   five issuers for purchases or sales before writing; every one needs a `holdings` entry. If an issuer
   announced nothing this week, use "No update announced" as `change`.

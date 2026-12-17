@@ -22,6 +22,10 @@ if (!Array.isArray(report.stories) || !report.stories.length) problems.push('sto
 for (const [i, s] of (report.stories || []).entries()) {
   for (const k of ['ticker', 'headline', 'body', 'sourceLabel', 'sourceUrl']) if (!s[k]) problems.push(`story ${i + 1}: missing ${k}`);
   if (s.sourceUrl && !s.sourceUrl.startsWith('https://')) problems.push(`story ${i + 1}: sourceUrl must be https`);
+  // Only today's news: the filing or announcement must be dated the report day, or the day before
+  // (late-filed items the previous scan could not see). Older items are repeats.
+  const ageDays = (Date.parse(`${report.date}T00:00:00Z`) - Date.parse(`${s.announced}T00:00:00Z`)) / 86400000;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s.announced || '') || !(ageDays >= 0 && ageDays <= 1)) problems.push(`story ${i + 1} (${s.ticker}): "announced" must be ${report.date} or the day before; older news is a repeat`);
 }
 for (const [, t] of ISSUERS) for (const k of ['change', 'total']) if (!report.holdings?.[t]?.[k]) problems.push(`holdings.${t}.${k} is missing`);
 if ((report.stories || []).filter(s => s.top).length > 1) problems.push('only one story can be top');
@@ -79,7 +83,8 @@ if (send) {
       from: 'Digital Credit Yield <contact@digitalcredityield.com>',
       to: RECIPIENT,
       subject: `For review: DCY News Report, ${longDate}`,
-      text: 'Draft news report attached (PDF, plus PNG for X). Check the figures against the source links before publishing. It has not been sent to anyone else.',
+      text: 'Draft news report attached (PDF, plus PNG for X). Check the figures against the source links before publishing. It has not been sent to anyone else.'
+        + (process.env.APPROVE_URL ? `\n\nHappy with it? Approve to add these stories to the homepage and news calendar:\n${process.env.APPROVE_URL}\n(Opens a page with a button; nothing is published until you press it.)` : ''),
       attachments: files.map(f => ({ filename: f, content: readFileSync(join(outDir, f)).toString('base64') })),
     }),
   });

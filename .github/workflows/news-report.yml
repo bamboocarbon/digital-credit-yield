@@ -22,7 +22,28 @@ jobs:
           node-version: 20
       - name: Install PDF tools
         run: sudo apt-get update && sudo apt-get install -y poppler-utils fonts-liberation
+      - name: Drop repeats, store the report as pending and get the approve link
+        id: pending
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          # Only today's news: the site strips any story whose source it already published or held
+          # pending in the last 7 days. Nothing goes on the site until Robin presses Approve.
+          # If this call fails the original report is still emailed for review, just without the link.
+          cp data/news-report/latest.json report-final.json
+          if RESP=$(curl -sf -X POST https://www.digitalcredityield.com/api/news/pending \
+              -H "Authorization: Bearer $CRON_SECRET" -H "Content-Type: application/json" \
+              --data-binary @data/news-report/latest.json); then
+            echo "$RESP" | node -e 'const r=JSON.parse(require("fs").readFileSync(0));require("fs").writeFileSync("report-final.json",JSON.stringify(r.report));console.log("dropped as repeats:",JSON.stringify(r.dropped));require("fs").appendFileSync(process.env.GITHUB_OUTPUT,"url="+(r.approveUrl||"")+"\n"+"count="+r.report.stories.length+"\n")'
+          else
+            echo "count=unknown" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Nothing new today
+        if: steps.pending.outputs.count == '0'
+        run: echo "Every story in this report was already published or reported, so no review email is sent."
       - name: Build and email the report
+        if: steps.pending.outputs.count != '0'
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
-        run: node scripts/newsReport.mjs data/news-report/latest.json out --send
+          APPROVE_URL: ${{ steps.pending.outputs.url }}
+        run: node scripts/newsReport.mjs report-final.json out --send
