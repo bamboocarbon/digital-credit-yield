@@ -18,6 +18,15 @@ function isUkWeekend(date = new Date()) {
   return weekday === 'Sat' || weekday === 'Sun';
 }
 
+// Christmas version of the weekend hero (Santa hat, snowflake socks, sleigh).
+// Shows only on the UK dates listed here; next year, change the dates.
+const CHRISTMAS_HERO_DATES = ['2026-12-19', '2026-12-20'];
+
+function weekendHeroFile(date = new Date()) {
+  const ukDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(date);
+  return CHRISTMAS_HERO_DATES.includes(ukDate) ? 'weekend-thought-christmas.jpg' : 'weekend-thought-spaceman.jpg';
+}
+
 function buildHtml(thought, today) {
   return `<!DOCTYPE html>
 <html>
@@ -53,7 +62,7 @@ function buildHtml(thought, today) {
 // stars around the quote. Kept fully separate from buildHtml so the weekday
 // template is never at risk of a weekend styling regression.
 function buildWeekendHtml(thought, today) {
-  const heroUrl = `${SITE_URL}/email/weekend-thought-spaceman.jpg`;
+  const heroUrl = `${SITE_URL}/email/${weekendHeroFile()}`;
   return `<!DOCTYPE html>
 <html>
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
