@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { getMoneyFlowData, buildCumulative, SEED_SATA_WEEKLY, SEED_BMNP_WEEKLY, SEED_CHAD_WEEKLY, mergeSatsWeekly, mergeMoreWeekly, mergeMoreBuybacks, moreAtmRows, moreBuybackRows, mergeBuybacks, SEED_SATA_BUYBACKS, SEED_SATS_BUYBACKS, SEED_BMNP_BUYBACKS, SEED_CHAD_BUYBACKS } from '@/lib/moneyFlowStore';
 import { getStockQuote } from '@/lib/fetchStockData';
-import { mergeStrategyWeekly, deriveStrcWeekly, deriveStrategyRaisedWeekly } from '@/lib/strategyFlow';
+import { mergeStrategyWeekly, deriveStrcWeekly, deriveStrategyRaisedWeekly, deriveStrcBuybackWeekly } from '@/lib/strategyFlow';
 
 // Read the stored Blob at request time. A static/ISR route would be prerendered during the Docker build, which has no
 // BLOB_READ_WRITE_TOKEN, baking in the seed-only data (which stops at SEED_THROUGH) — found 2026-11-11. The response's
@@ -73,7 +73,14 @@ export async function GET() {
     satsBuybacks,
     bmnpBuybacks,
     chadBuybacks,
-    cumulative: buildCumulative(strategyRaisedWeekly, sataWeekly, bmnpWeekly, chadWeekly, moreWeekly, satsWeekly),
+    cumulative: buildCumulative(strategyRaisedWeekly, sataWeekly, bmnpWeekly, chadWeekly, moreWeekly, satsWeekly, {
+      strc: deriveStrcBuybackWeekly(strategyWeekly),
+      sata: sataBuybacks,
+      sats: satsBuybacks,
+      bmnp: bmnpBuybacks,
+      chad: chadBuybacks,
+      more: moreBuybacks,
+    }),
     lastUpdated: data?.lastUpdated ?? null,
   }, {
     // The Blob read makes this route dynamic, so `revalidate` above is ignored — cache at the CDN
