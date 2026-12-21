@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-21",
+  "stories": [
+    {
+      "ticker": "BMNP",
+      "top": true,
+      "headline": "Bitmine passes 5% of ETH supply, makes first BMNP buyback",
+      "body": "Bitmine's ether holdings reached 6,115,953 ETH, 5.00% of total supply, after buying 6,548 ETH in the week to 20 December. The board says total crypto and cash holdings now exceed $9.8bn. Separately, Bitmine made its first repurchase under the $385m BMNP buyback programme announced 7 December: 10,276 shares at an average $94.51, for $971,217.",
+      "announced": "2026-12-21",
+      "sourceLabel": "Bitmine 8-K/press release, 21 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226057580/ex99-1.htm"
+    },
+    {
+      "ticker": "STRC",
+      "headline": "Strategy buys 1,500 bitcoin, steps up STRC buybacks",
+      "body": "Strategy bought 1,500 bitcoin for $68.3m (average $45,551) in the week to 20 December, funded by common-share sales, taking total holdings to 855,000 BTC. It also repurchased 3,530,104 STRC shares for $328.3m that week, after raising its preferred/common buyback authorisation to $5.0bn on 14 December; $965.1m remains available.",
+      "announced": "2026-12-21",
+      "sourceLabel": "Strategy 8-K, 21 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm"
+    },
+    {
+      "ticker": "MORE",
+      "headline": "Smarter Web launches systematic Bitcoin Accumulation Programme",
+      "body": "The Smarter Web Company has launched a Bitcoin Accumulation Programme, allocating an initial £2m from its Treasury Cash Balance to target roughly one bitcoin a day. The board says its separate £2.55m Dividend Cash Balance, covering about 24 months of MORE dividends, is unaffected. Weekly holdings updates will now follow each Thursday.",
+      "announced": "2026-12-21",
+      "sourceLabel": "SWC RNS, 21 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/launch-of-bitcoin-accumulation-programme/9935115"
+    },
+    {
+      "ticker": "CHAD",
+      "headline": "DeFi Development adds 4,950 SOL, CHAD completes 55th daily dividend",
+      "body": "DeFi Development Corp grew its SOL treasury by 4,950 in the week to 18 December, to 2,643,916 SOL and equivalents, its 15th straight week of growth. CHAD, its preferred stock, made its 55th consecutive business-day dividend payment on 21 December at the current 14.00% annual rate.",
+      "announced": "2026-12-21",
+      "sourceLabel": "DeFi Development 8-K/press release, 21 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000220/dfdv-exx991_122126.htm"
+    },
+    {
+      "ticker": "SATA",
+      "headline": "Strive adds 40 bitcoin, lifts holdings to 44,350 BTC",
+      "body": "Strive bought 40 bitcoin at an average of about $45,541 in the week to 18 December, taking total holdings to 44,350 BTC. The company also sold 500,000 Class A shares for $4.7m gross under its at-the-market programme over the same week.",
+      "announced": "2026-12-21",
+      "sourceLabel": "Strive 8-K, 21 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026080533/asst-20261221.htm"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "+1,500 BTC", "total": "855,000 BTC" },
+    "SATA": { "change": "+40 BTC", "total": "44,350 BTC" },
+    "BMNP": { "change": "+6,548 ETH", "total": "6,115,953 ETH" },
+    "CHAD": { "change": "+4,950 SOL", "total": "2,643,916 SOL" },
+    "MORE": { "change": "No update announced", "total": "2,109.30 BTC" }
+  }
+}
