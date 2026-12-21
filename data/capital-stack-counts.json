@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-17T14:32:27.482Z",
+ "generatedAt": "2026-12-21T13:55:50.101Z",
  "strategy": {
   "ledger": {
    "counts": {
-    "STRC": 66776795,
+    "STRC": 63246691,
     "STRF": 12840000,
     "STRK": 14020000,
     "STRD": 14024000,
     "STRE": 7750000,
-    "MSTR": 439756376
+    "MSTR": 450689838
    },
-   "appliedThrough": "2026-12-13",
+   "appliedThrough": "2026-12-20",
    "applied": [
     "sold|2026-10-18",
     "repurchased|2026-10-18",
@@ -28,17 +28,19 @@
     "sold|2026-12-06",
     "repurchased|2026-12-06",
     "sold|2026-12-13",
-    "repurchased|2026-12-13"
+    "repurchased|2026-12-13",
+    "sold|2026-12-20",
+    "repurchased|2026-12-20"
    ]
   },
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "counts": {
-   "STRC": 66776795,
+   "STRC": 63246691,
    "STRF": 12840000,
    "STRK": 14020000,
    "STRD": 14024000,
    "STRE": 7750000,
-   "MSTR": 439756376
+   "MSTR": 450689838
   },
   "base": {
    "asOf": "2026-10-11",
@@ -54,15 +56,15 @@
   }
  },
  "strive": {
-  "asOf": "2026-12-11",
-  "classA": 120764504,
+  "asOf": "2026-12-18",
+  "classA": 121264504,
   "classB": 8180825,
-  "commonEffective": 128945329,
+  "commonEffective": 129445329,
   "SATA": 14030176,
   "SATS": 7177904,
-  "bitcoinHeld": 44310,
-  "source": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026078732/asst-20261214.htm",
-  "filed": "2026-12-14"
+  "bitcoinHeld": 44350,
+  "source": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026080533/asst-20261221.htm",
+  "filed": "2026-12-21"
  },
  "swc": {
   "ordinary": {
