@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-22T13:55:40.227Z",
+ "fetchedAt": "2026-12-23T13:55:43.655Z",
  "MSTR": {
   "cik": "0001050446",
   "filings": [
@@ -91,6 +91,20 @@
  "BMNR": {
   "cik": "0001829311",
   "filings": [
+   {
+    "form": "DEFA14A",
+    "date": "2026-12-22",
+    "accession": "0001493152-26-057924",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226057924/formdefa14a.htm",
+    "docs": []
+   },
+   {
+    "form": "DEF 14A",
+    "date": "2026-12-22",
+    "accession": "0001493152-26-057915",
+    "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226057915/formdef14a.htm",
+    "docs": []
+   },
    {
     "form": "8-K",
     "date": "2026-12-21",
@@ -220,13 +234,6 @@
     "date": "2026-12-09",
     "accession": "0001805526-26-000204",
     "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000204/fwpwendyo.htm",
-    "docs": []
-   },
-   {
-    "form": "FWP",
-    "date": "2026-12-08",
-    "accession": "0001805526-26-000202",
-    "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000202/chadsocialmediadec26.htm",
     "docs": []
    }
   ]
