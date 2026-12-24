@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T13:55:50.101Z",
+ "generatedAt": "2026-12-24T13:55:46.683Z",
  "strategy": {
   "ledger": {
    "counts": {
@@ -94,6 +94,12 @@
      {
       "key": "2026-12-10|Bitcoin Purchase and ATM Update",
       "date": "2026-12-10",
+      "shares": 0,
+      "proceeds": null
+     },
+     {
+      "key": "2026-12-24|Bitcoin Purchase and ATM Update",
+      "date": "2026-12-24",
       "shares": 0,
       "proceeds": null
      }
