@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-24",
+  "stories": [
+    {
+      "ticker": "MORE",
+      "headline": "Smarter Web buys 11.41 bitcoin in first update under new programme",
+      "body": "The Smarter Web Company bought 11.41 bitcoin at an average £36,170 each (£412,793), its first weekly update since launching a daily Bitcoin Accumulation Programme on 21 December. Total holdings reached 2,120.72 BTC. The company also sold 1,251,190 ordinary shares for £249,768 net under its at-the-market facility; no MORE preferred shares were sold or bought back this week.",
+      "announced": "2026-12-24",
+      "sourceLabel": "SWC RNS, 24 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/bitcoin-purchase-and-atm-update-/9942368"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "No update announced", "total": "855,000 BTC" },
+    "SATA": { "change": "No update announced", "total": "44,350 BTC" },
+    "BMNP": { "change": "No update announced", "total": "6,115,953 ETH" },
+    "CHAD": { "change": "No update announced", "total": "2,643,916 SOL" },
+    "MORE": { "change": "+11.41 BTC", "total": "2,120.72 BTC" }
+  }
+}
