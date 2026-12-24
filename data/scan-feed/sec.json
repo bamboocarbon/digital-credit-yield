@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23T13:55:43.655Z",
+ "fetchedAt": "2026-12-24T13:55:42.462Z",
  "MSTR": {
   "cik": "0001050446",
   "filings": [
@@ -227,13 +227,6 @@
     "date": "2026-12-10",
     "accession": "0001805526-26-000206",
     "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000206/chadsammyfwp.htm",
-    "docs": []
-   },
-   {
-    "form": "FWP",
-    "date": "2026-12-09",
-    "accession": "0001805526-26-000204",
-    "url": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000204/fwpwendyo.htm",
     "docs": []
    }
   ]
