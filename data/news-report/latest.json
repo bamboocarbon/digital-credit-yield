@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-28",
+  "stories": [
+    {
+      "ticker": "STRC",
+      "headline": "Strategy halts bitcoin buying for the week, steps up STRC buybacks",
+      "body": "Strategy bought no bitcoin in the week to 27 December, holding its total at 855,000 BTC. It repurchased 2,477,886 STRC shares for $242.6 million, funded from MSTR share sales, leaving $722.5 million of its $5.0 billion preferred-buyback authority. The USD Reserve backing preferred dividends stood at $3.64 billion.",
+      "announced": "2026-12-28",
+      "sourceLabel": "Strategy 8-K, 28 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+    },
+    {
+      "ticker": "SATA",
+      "headline": "Strive adds 94 bitcoin, holdings reach 44,444 BTC",
+      "body": "Strive bought 94 bitcoin at an average $48,344 each in the week to 24 December, lifting its total to 44,444 BTC. Cash and cash equivalents rose to $439.2 million from $422.2 million, and the company sold 2,412,449 Class A shares for $26.7 million gross under its at-the-market programme.",
+      "announced": "2026-12-28",
+      "sourceLabel": "Strive 8-K, 28 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm"
+    },
+    {
+      "ticker": "BMNP",
+      "headline": "Bitmine buys back more BMNP as ether holdings edge up to 6.12 million",
+      "body": "Bitmine's ether holdings rose to 6,117,059 ETH, keeping it at roughly 5% of total ETH supply. The firm repurchased 2,266 BMNP preferred shares for $218,387 at an average $96.38, and bought back about 2 million BMNR common shares for $27 million, taking its 2026 common buybacks to $547.3 million.",
+      "announced": "2026-12-28",
+      "sourceLabel": "Bitmine press release, 28 Dec",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/ex99-1.htm"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "No update announced", "total": "855,000 BTC" },
+    "SATA": { "change": "+94 BTC", "total": "44,444 BTC" },
+    "BMNP": { "change": "+1,106 ETH", "total": "6,117,059 ETH" },
+    "CHAD": { "change": "No update announced", "total": "2,643,916 SOL" },
+    "MORE": { "change": "No update announced", "total": "2,120.72 BTC" }
+  }
+}
