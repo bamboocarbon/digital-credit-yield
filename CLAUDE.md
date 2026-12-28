@@ -155,3 +155,20 @@ Rules for the report, which is meant for publication:
 - `top: true` on one story only, and only for a clearly major event. Otherwise leave it off.
 - Factual and neutral: no advice, forecasts or hype. Attribute company claims ("The board says").
 - British spelling. Keep it to one page where possible: bodies under 60 words each.
+
+## DCY Regulatory & News Scan — Superplanet (SUPA) internal BTC log (ADDED 28 Dec 2026, at Robin's request)
+This ADDS to Step 13 — it does not change SUPA's watch-tier status. SUPA still gets no hub page, no
+site-visible tracking and no wiring into any constant or component.
+
+- `data/superplanet-holdings.json` is an internal-only log of Superplanet's BTC holdings, read by nobody
+  but this routine (and Robin, by opening the file). Each run, after Step 13's SUPA research, append an
+  entry: `{ date, event, totalBtc, btcPurchased, avgPrice, source, sourceLabel }` — `totalBtc` only when
+  a running total is actually disclosed that week (an 8-K, press release, or Superplanet's own IR graphic
+  posted to X/elsewhere); otherwise leave it `null` and just log that week's `btcPurchased`/`avgPrice` from
+  the 8-K, same as the other issuers' weekly purchases.
+- Superplanet's 8-Ks usually disclose only the week's purchase, not a running total — don't back-calculate
+  a total yourself and write it as `totalBtc`; only enter one straight from a source that states it outright.
+  If a back-calculated sum would disagree with the next disclosed total, that's expected (a purchase can
+  fall outside the 14-day feed window) — note it, don't "correct" the disclosed figure to match your math.
+- Commit this file with the same commit rule as Steps 6-9 (session branch, ask before main) — it's a repo
+  change like any other, even though it never reaches the live site.

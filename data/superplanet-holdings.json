@@ -1,0 +1,43 @@
+{
+  "_notes": "Internal-only running log of Superplanet (SUPA) BTC holdings. NOT imported by any page, component or constant — SUPA stays watch-tier (news-only, no site tracking) per Step 13 of the regulatory-scan routine until a public SUPA preferred launches. Kept here purely so the daily scan doesn't have to reconstruct the running total by hand each week. Added 28 Dec 2026 at Robin's request. Each entry reflects the best figure available that week: a company-disclosed running total when one exists (8-K, press release or Superplanet's own IR graphic), otherwise just the period's purchase with a null total.",
+  "log": [
+    {
+      "date": "2026-12-01",
+      "event": "Nasdaq listing close (SLE -> SUPA)",
+      "totalBtc": 2155,
+      "btcPurchased": null,
+      "avgPrice": null,
+      "source": "https://cryptobriefing.com/metaplanet-2100-btc-coinbase-prime-superplanet",
+      "sourceLabel": "CryptoBriefing, 1 Dec 2026 (WebSearch) — Metaplanet's 2,100 BTC contribution + 55 BTC Super League already held"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Weekly purchase, period 9-11 Dec",
+      "totalBtc": null,
+      "btcPurchased": 8,
+      "avgPrice": 47467.97,
+      "source": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039565/slgg20261213_8k.htm",
+      "sourceLabel": "Superplanet 8-K, 14 Dec 2026"
+    },
+    {
+      "date": "2026-12-18",
+      "event": "Weekly purchase, period 14-18 Dec",
+      "totalBtc": null,
+      "btcPurchased": 8,
+      "avgPrice": 44915.86,
+      "source": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926040377/slgg20261219_8k.htm",
+      "sourceLabel": "Superplanet 8-K, 21 Dec 2026"
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Weekly purchase, period 22-27 Dec",
+      "totalBtc": 2184,
+      "btcPurchased": 8,
+      "avgPrice": 48122,
+      "avgCostAllHeld": 62907,
+      "source": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926040752/slgg20261227_8k.htm",
+      "sourceLabel": "Superplanet 8-K, 28 Dec 2026 (purchase) + Superplanet IR graphic, 28 Dec 2026 (total BTC held, avg cost of all BTC held)",
+      "note": "First company-disclosed running total since the 1 Dec listing close. 2,155 + 8 + 8 + 8 = 2,179 would be the naive sum from the three weekly 8-Ks above; the real total is 5 BTC higher, implying a small purchase in the 1-9 Dec gap that wasn't captured in the 14-day SEC feed window. Treat totalBtc entries as authoritative over any back-calculated sum."
+    }
+  ]
+}
