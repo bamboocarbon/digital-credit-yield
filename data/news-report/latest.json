@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "stories": [
+    {
+      "ticker": "MORE",
+      "headline": "Smarter Web buys 9.28 bitcoin, holdings reach 2,130 BTC",
+      "body": "The Smarter Web Company bought 9.28 bitcoin at an average \u00a338,196 each (\u00a3354,594), its second weekly update under the Bitcoin Accumulation Programme launched 21 December. Total holdings reached 2,130.00 BTC, with a net average purchase price of \u00a398,401 per bitcoin across all purchases to date.",
+      "announced": "2026-12-31",
+      "sourceLabel": "SWC RNS, 31 Dec",
+      "sourceUrl": "https://www.investegate.co.uk/announcement/rns/the-smarter-web-company-plc--swc/bitcoin-purchase/9949536"
+    }
+  ],
+  "holdings": {
+    "STRC": { "change": "No update announced", "total": "855,000 BTC" },
+    "SATA": { "change": "No update announced", "total": "44,444 BTC" },
+    "BMNP": { "change": "No update announced", "total": "6,117,059 ETH" },
+    "CHAD": { "change": "No update announced", "total": "2,643,916 SOL" },
+    "MORE": { "change": "+9.28 BTC", "total": "2,130.00 BTC" }
+  }
+}
