@@ -11,6 +11,17 @@
       "sourceLabel": "CryptoBriefing, 1 Dec 2026 (WebSearch) — Metaplanet's 2,100 BTC contribution + 55 BTC Super League already held"
     },
     {
+      "date": "2026-12-07",
+      "event": "Daily/weekly purchase, disclosed 7 Dec",
+      "totalBtc": 2160,
+      "btcPurchased": 5,
+      "avgPrice": 46745.12,
+      "avgCostAllHeld": 63086.02,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001621672/000143774926038993/slgg20261207_8k.htm",
+      "sourceLabel": "Superplanet 8-K, 7 Dec 2026",
+      "note": "Found via WebSearch on the 1 Jan 2027 run, filling the gap the 28 Dec entry flagged. 2,155 (1 Dec) + 5 = 2,160, matching this 8-K's own disclosed running total exactly."
+    },
+    {
       "date": "2026-12-11",
       "event": "Weekly purchase, period 9-11 Dec",
       "totalBtc": null,
@@ -37,7 +48,7 @@
       "avgCostAllHeld": 62907,
       "source": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926040752/slgg20261227_8k.htm",
       "sourceLabel": "Superplanet 8-K, 28 Dec 2026 (purchase) + Superplanet IR graphic, 28 Dec 2026 (total BTC held, avg cost of all BTC held)",
-      "note": "First company-disclosed running total since the 1 Dec listing close. 2,155 + 8 + 8 + 8 = 2,179 would be the naive sum from the three weekly 8-Ks above; the real total is 5 BTC higher, implying a small purchase in the 1-9 Dec gap that wasn't captured in the 14-day SEC feed window. Treat totalBtc entries as authoritative over any back-calculated sum."
+      "note": "2,155 (1 Dec) + 5 (7 Dec) + 8 (11 Dec) + 8 (18 Dec) + 8 (this week) = 2,184 — reconciles exactly with the 7 Dec entry added 1 Jan 2027, which filled the gap this note originally flagged. Treat totalBtc entries as authoritative over any back-calculated sum regardless."
     }
   ]
 }
